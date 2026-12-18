@@ -14,6 +14,11 @@ import SortingPage from "./pages/Sorting";
 import BubblesortPage from "./pages/Bubblesort";
 import SelectionsortPage from "./pages/Selectionsort";
 import InsertionSortPage from "./pages/Insertionsort";
+import GraphPage from "./pages/GraphPage";
+import BFSPage from "./pages/BFS";
+import DFSPage from "./pages/DFS";
+import GraphBuilder from "./pages/GraphBuilder";
+
 
 
 function TopicPage() {
@@ -46,7 +51,10 @@ function App() {
         <Route path="/sorting/bubble-sort" element={<BubblesortPage />} />
         <Route path="/sorting/selection-sort" element={<SelectionsortPage />} />
         <Route path="/sorting/insertion-sort" element={<InsertionSortPage />} />
-        <Route path="/graph" element={<TopicPage />} />
+        <Route path="/graph" element={<GraphPage />} />
+        <Route path="/graph/bfs" element={<BFSPage />} />
+        <Route path="/graph/dfs" element={<DFSPage />} />
+        <Route path="/graph/graph-builder" element={<GraphBuilder />} />
       </Routes>
     </BrowserRouter>
   );
