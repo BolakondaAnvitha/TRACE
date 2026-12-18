@@ -1,75 +1,28 @@
-# React + TypeScript + Vite
+# TRACE – Interactive Code Visualization Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Every line has a story. See it unfold.**
 
-Currently, two official plugins are available:
+TRACE is an interactive code visualization platform designed to make programming easier to understand through step-by-step animations and real-time execution insights.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+It helps learners understand how algorithms work by connecting actual Python code with visual representations.
 
-## React Compiler
+## Features
+- Step-by-step algorithm visualizations.
+- Interactive code-line highlighting.
+- Linear Search and Binary Search.
+- Bubble Sort, Selection Sort, and Insertion Sort.
+- Predict algorithm behavior through interactive challenges.
+- Track comparisons, swaps, and algorithm complexity.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Future Scope
+- AI-powered code visualization.
+- Paste custom code and visualize its execution.
+- Beginner-friendly, line-by-line AI explanations.
 
-## Expanding the ESLint configuration
+## Tech Stack
+- React
+- TypeScript
+- Vite
+- CSS
+- Python (algorithm logic)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
